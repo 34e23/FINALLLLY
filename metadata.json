@@ -1,0 +1,6 @@
+{
+  "name": "اختصار وروابط الانتظار التعليمية",
+  "description": "منصة انتظار تحميل الكتب والامتحانات مع 6 مساحات إعلانية ولوحة تحكم متكاملة للإدارة والتخصيص",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
